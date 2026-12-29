@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Stream Overlay Clipboard",
+  "description": "Отправляй любой текст прямо на OBS-оверлей через локальный WebSocket.",
+  "version": "0.1.0",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "http://127.0.0.1:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "send-text": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Send selected text to OBS overlay"
+    },
+    "clear-overlay": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+X"
+      },
+      "description": "Clear overlay text"
+    }
+  }
+}

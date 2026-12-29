@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Нить · Читалка EMOCHI World</title><link rel="stylesheet" href="style.css"><body><header><div class="brand"><svg width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="13" fill="#613ebb"/><path d="M7 25C27 -6 33 16 21 21S7 38 33 18" stroke="white" fill="none" stroke-width="2.4"/><path fill="#f3cf86" d="M29 5l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z"/></svg>Нить</div><span class="tag">EMOCHI World</span><div class="push"></div><small class="local">● &nbsp; Локальное чтение</small></header><main><div class="top"><div><h1>Текст чата</h1><p>Демонстрация на вымышленной истории</p></div><button onclick="box.value=original">Вернуть пример</button></div>
+<section id="phone"><div class="row"><span class="icon"></span><h2>Письмо с маяка</h2></div><small>Редактирование в браузере · без сохранения</small></section>
+<div class="grid"><section><div class="row"><h2>Переписка</h2><button class="primary" onclick="navigator.clipboard.writeText(box.value).then(()=>this.textContent='Скопировано')">Копировать всё</button></div>
+<textarea id="chat" aria-label="Переписка">Лея: Капитан, я нашла письмо отца в старом маяке. На конверте печать Совета.
+
+Марк: Не вскрывай его до рассвета. Я обещаю никому не говорить о находке.
+
+Лея: Тогда спрячь письмо в сейфе. Ключ пока останется у меня.
+
+Марк: Я положил письмо в сейф и закрыл дверцу. Слышишь? Кто-то стучит внизу.</textarea></section></div></main>
+<script>const box=document.querySelector('#chat'),original=box.value</script></body></html>

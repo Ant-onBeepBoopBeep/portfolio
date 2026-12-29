@@ -1,0 +1,15 @@
+{
+  "name": "stream-overlay-clipboard",
+  "version": "0.1.0",
+  "description": "Local OBS overlay text sender via browser extension and WebSocket.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

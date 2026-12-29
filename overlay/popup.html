@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stream Overlay Clipboard</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Stream Overlay</h1>
+    <p class="subtitle">Отправить текст в OBS-оверлей через локальный сервер</p>
+
+    <label for="manualText">Текст для отправки</label>
+    <textarea id="manualText" placeholder="Напиши или выдели текст на странице..."></textarea>
+
+    <div class="row">
+      <button id="sendButton" class="primary">Отправить на стрим</button>
+      <button id="clearButton" class="secondary">Очистить</button>
+    </div>
+
+    <button id="sendSelectedButton" class="link">Отправить выделенное</button>
+
+    <div class="meta-row">
+      <label for="autoHide">Автоскрытие, сек</label>
+      <input id="autoHide" type="number" min="0" value="0" />
+    </div>
+
+    <div class="section">
+      <div class="section-header">
+        <h2>Пресеты</h2>
+        <button id="addPreset" class="small">+ сохранить</button>
+      </div>
+      <div id="presetsList" class="list"></div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">
+        <h2>История</h2>
+        <button id="clearHistory" class="small">Очистить</button>
+      </div>
+      <div id="historyList" class="list"></div>
+    </div>
+
+    <div id="statusBar" class="status">Сервер: http://localhost:3000</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
